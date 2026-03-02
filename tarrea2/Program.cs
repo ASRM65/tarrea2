@@ -24,12 +24,15 @@
                 else
                     menores.Add($"{nombre} - {edad}");
             }
-
+            if (mayores.Count > 0){
             Console.WriteLine("\nmayores de edad:");
             MostrarLista(mayores);
-
+            }
+            if (menores.Count > 0){
             Console.WriteLine("\nmenores de edad:");
             MostrarLista(menores);
+            }
+            
             Console.WriteLine("\npresiona una tecla para salir...");
             Console.ReadKey();
         }
